@@ -32,6 +32,8 @@ y la seccion footer que contiene
 
 ![image](https://github.com/ojedam13/ecommerce-utn/assets/80652770/ffed0bc2-5723-401b-8f7e-00ff698cb12e)
 
+
 - los datos de contacto
-![image](https://github.com/ojedam13/ecommerce-utn/assets/80652770/2f47cfb9-76f9-415b-9b45-5c3a639f21ee)
+
+ ![image](https://github.com/ojedam13/ecommerce-utn/assets/80652770/2f47cfb9-76f9-415b-9b45-5c3a639f21ee)
 
